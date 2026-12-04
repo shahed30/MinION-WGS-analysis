@@ -136,7 +136,7 @@ docs/WORKFLOW.md                  the full protocol, including the manual steps
 
 ---
 
-## Running another barcode
+## Running another sample
 
 Copy `config.sh`, change `SAMPLE` and `RAW_DIR`, and point `run_pipeline.sh` at
 it — or simply keep one checkout per sample. Each sample writes to its own
